@@ -1,1 +1,3 @@
-[API Docs](wiki/api/DateTime)
+# 🕰️ Godot Date Time Wiki
+
+* [[API Documentation|DateTime]]
