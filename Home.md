@@ -1,1 +1,1 @@
-Welcome to the godot-datetime wiki!
+[API Docs](api/DateTime.md)
