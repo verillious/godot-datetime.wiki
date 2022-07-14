@@ -1,1 +1,1 @@
-[API Docs](api/DateTime)
+[API Docs](wiki/api/DateTime)
