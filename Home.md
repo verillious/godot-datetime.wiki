@@ -1,1 +1,1 @@
-[API Docs](api/DateTime.md)
+[API Docs](api/DateTime)
